@@ -2,10 +2,10 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Illia Tkachuk",
-    "label": "Software Engineer",
+    "label": "Senior Backend Engineer · Scala & Distributed Systems",
     "image": "https://avatars.githubusercontent.com/u/427642",
     "email": "illia@tkachuk.xyz",
-    "summary": "As a Senior Scala Engineer at AMV, I apply my passion for functional programming and distributed systems to build scalable and reliable backend services for the online marketplace platform.\n\nI have over 15 years of experience in software development, with a strong focus on Scala and JVM technologies.\n\nI have successfully led and contributed to multiple projects involving microservices, REST API, Kafka, Akka, cats, cats-effect and http4s. I also have proficiency in Python, Kotlin, Rust, GCP, AWS and various databases.\n\nI hold a master's degree in Mathematics and Informatics from Kherson State University, where I developed my analytical and problem-solving skills.\n\nI enjoy learning new tools and frameworks, collaborating with other engineers, and delivering high-quality code that meets the business needs and user expectations.",
+    "summary": "Senior backend engineer with 15+ years of software development experience, focused on Scala, functional programming, and distributed systems. Recent work includes backend services for an automotive marketplace and cryptocurrency trading.",
     "url": "https://resume.tkachuk.xyz",
     "location": {
       "city": "Amsterdam",
@@ -33,7 +33,7 @@
       "position": "Senior Backend Engineer",
       "url": "https://www.automotive-mediaventions.nl/",
       "startDate": "2024-05-15",
-      "summary": "Backend developer on Automotive marketplace  platform",
+      "summary": "Develop and operate Scala services for an automotive marketplace. Integrate external exchanges and internal services, deploy to Kubernetes, and improve backend performance.",
       "highlights": [
         "Perform design, development and bug-fixing tasks",
         "Deploy and maintain services in a Kubernetes cluster",
@@ -56,7 +56,7 @@
       "url": "https://getbux.com/",
       "startDate": "2022-03-01",
       "endDate": "2024-04-30",
-      "summary": "Backend developer responsible for the cryptocurrency trading services of BUX app.",
+      "summary": "Developed and supported the backend services behind cryptocurrency trading in the BUX app. Integrated external exchanges, maintained services on Kubernetes, and provided on-call support.",
       "highlights": [
         "Perform design, development and bug-fixing tasks",
         "Deploy and maintain services in a Kubernetes cluster",
