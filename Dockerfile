@@ -14,8 +14,7 @@ RUN npm install jsonresume-theme-even
 COPY . .
 RUN mkdir public
 RUN resume export public/index.html --theme elegant
-RUN PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium RESUME_PUPPETEER_NO_SANDBOX=1 \
-    resume export public/cv.pdf --theme macchiato
+RUN PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium RESUME_PUPPETEER_NO_SANDBOX=1 resume export public/cv.pdf --theme elegant
 RUN node scripts/add-cv-download.cjs
 
 
