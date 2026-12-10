@@ -7,14 +7,16 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 RUN PUPPETEER_SKIP_DOWNLOAD=true npm install -g resume-cli
-RUN npm install jsonresume-theme-macchiato
-RUN npm install jsonresume-theme-elegant
-RUN npm install jsonresume-theme-even
+# RUN npm install jsonresume-theme-macchiato
+# RUN npm install jsonresume-theme-elegant
+# RUN npm install jsonresume-theme-even
+RUN npm install jsonresume-theme-europass-inspired
+RUN npm install jsonresume-theme-sidebar
 
 COPY . .
 RUN mkdir public
-RUN resume export public/index.html --theme elegant
-RUN PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium RESUME_PUPPETEER_NO_SANDBOX=1 resume export public/cv.pdf --theme elegant
+RUN resume export public/index.html --theme sidebar
+RUN PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium RESUME_PUPPETEER_NO_SANDBOX=1 resume export public/cv.pdf --theme europass-inspired
 RUN node scripts/add-cv-download.cjs
 
 
